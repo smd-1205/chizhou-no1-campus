@@ -4,17 +4,29 @@
 
 **[下载 Blender 工程 · 约 396 MB](https://github.com/smd-1205/chizhou-no1-campus/releases/download/v1.0.0/Chizhou_No1_HighSchool_Final.blend)**　·　[版本说明](https://github.com/smd-1205/chizhou-no1-campus/releases/tag/v1.0.0)　·　[使用许可](#使用许可)
 
-> 模型、贴图和动画都在同一个 `.blend` 文件里。请从上方链接下载，GitHub 的 **Download ZIP** 只包含项目说明。
+> 模型、贴图和动画都在同一个 `.blend` 文件里。GitHub 的 **Download ZIP** 只包含项目说明和展示图片，请从上方链接下载工程。
 
-## 回一中走走
+## 项目展示
 
-从东门进校，沿着林荫道望向新实楼。转进教学区，能看见连廊上的“勤学守时”。走到篮球场边，知辛楼那面红砖花墙上，九个方孔排成了三行。
+以下是从本工程的 Blender Cycles 渲染画面中选出的五个视角。点击图片可查看原图。
 
-做这个模型，是想把这些一眼就能认出的细节留下来。你也可以把相机放在当年坐过的看台上，给记忆里的校园拍一张照片。
+[![从东门校名墙望向林荫道与新实楼](images/east-gate.jpg)](images/east-gate.jpg)
 
-## 一起补全校园记忆
+| 清溪河畔 · 校园全景 | 教学楼 · 钟楼与连廊 |
+| :---: | :---: |
+| [![从空中俯瞰清溪河畔的校园、教学区与运动场](images/campus.jpg)](images/campus.jpg) | [![教学楼的钟楼与玻璃连廊](images/clock-tower.jpg)](images/clock-tower.jpg) |
+| **阅览室 · 书架之间** | **田径场 · 看台上的视角** |
+| [![学生在阅览室书架前阅读](images/reading-room.jpg)](images/reading-room.jpg) | [![从看台望向跑道上的同学](images/track.jpg)](images/track.jpg) |
 
-如果你记得某处建筑改造前的样子，或发现模型里有细节和实景对不上，欢迎[在 Issues 留言](https://github.com/smd-1205/chizhou-no1-campus/issues/new)。写下**地点、大致年份和你记得的细节**就好。不同年份的线索能帮我们分清哪些地方后来改建了，哪些地方还需要修正。
+## 欢迎投稿校园照片
+
+欢迎校友、师生和关心池州一中的朋友分享新老校园照片，帮助我们完善模型。楼梯从哪一侧上楼、连廊改造前是什么样子、花墙上有哪些题字，这些细节往往只有近景照片才能看清。
+
+**[投稿校园照片](https://github.com/smd-1205/chizhou-no1-campus/issues/new?title=%E3%80%90%E6%A0%A1%E5%9B%AD%E7%85%A7%E7%89%87%E3%80%91%E5%9C%B0%E7%82%B9%20%C2%B7%20%E5%B9%B4%E4%BB%BD&body=%E6%8B%8D%E6%91%84%E5%9C%B0%E7%82%B9%E5%92%8C%E6%9C%9D%E5%90%91%EF%BC%9A%0A%0A%E6%8B%8D%E6%91%84%E5%B9%B4%E4%BB%BD%EF%BC%88%E5%A4%A7%E8%87%B4%E5%8D%B3%E5%8F%AF%EF%BC%89%EF%BC%9A%0A%0A%E6%83%B3%E8%A1%A5%E5%85%85%E6%88%96%E4%BF%AE%E6%AD%A3%E7%9A%84%E7%BB%86%E8%8A%82%EF%BC%9A%0A%0A%E7%85%A7%E7%89%87%E6%88%96%E5%85%AC%E5%BC%80%E9%93%BE%E6%8E%A5%EF%BC%9A%0A%0A%3C!--%20%E5%8F%AF%E5%B0%86%E7%85%A7%E7%89%87%E6%8B%96%E5%88%B0%E8%BF%99%E9%87%8C%E3%80%82%E8%AF%B7%E7%A1%AE%E8%AE%A4%E6%9C%89%E6%9D%83%E5%85%AC%E5%BC%80%E5%88%86%E4%BA%AB%EF%BC%8C%E5%B9%B6%E9%81%AE%E6%8C%A1%E4%BA%BA%E8%84%B8%E3%80%81%E8%BD%A6%E7%89%8C%E7%AD%89%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%82%20--%3E)**　·　[查看已有投稿与讨论](https://github.com/smd-1205/chizhou-no1-campus/issues)
+
+把照片拖进投稿框，或贴上公开链接，写下**拍摄地点、大致年份**和希望补充的细节。如果知道镜头朝向，也请一并注明。
+
+> 投稿会在 GitHub 公开显示。请只分享自己拍摄或获准公开的照片，上传前请遮挡人脸、车牌、姓名等个人信息。照片仅作建模参考，不随本工程按 CC BY 4.0 发布。
 
 ## 建模依据与边界
 
@@ -37,3 +49,11 @@
 `v1.0.0` · `Chizhou_No1_HighSchool_Final.blend` · 395,589,384 字节
 
 SHA-256　`4d53da9e7e62bdf78fa6cd068197b0cb720b8e07cee617d206b9acf3d8d54ec8`
+
+## 致谢
+
+感谢拍摄、整理并公开分享校园影像的校友们。你们留下的航拍全景、楼前近照和日常随拍，让我们能从不同年份、不同角度核对校园的变化。也感谢每一位指出模型偏差、补充细节的朋友。
+
+## 校训题记
+
+> **「居敬持志，成己成物」**
